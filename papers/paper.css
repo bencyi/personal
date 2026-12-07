@@ -188,3 +188,34 @@
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+/* LaTeX-converted papers (pandoc -> MathML, no JS): status line, evidence
+   tags, section numbers; display math and wide tables scroll in their box. */
+.paper--tex .paper__byline { padding-bottom: 0; border-bottom: 0; }
+.paper .paper__status {
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.8;
+  margin-top: 0.9rem;
+}
+.paper__secno { color: var(--accent); font-family: var(--font-mono); font-size: 0.7em; margin-right: 0.55em; }
+.paper__ev {
+  color: var(--accent);
+  font-size: 0.62rem;
+  overflow-wrap: anywhere;
+}
+.paper--tex p, .paper--tex figcaption { overflow-wrap: break-word; }
+.paper--tex p a, .paper__ref a { color: var(--accent); }
+.paper__math {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1rem 1.2rem;
+  margin-top: 1.4em;
+  overflow-x: auto;
+  max-width: 100%;
+}
+.paper__math math[display="block"] { margin: 0 auto; }
+.paper__tablescroll { overflow-x: auto; max-width: 100%; }
+.paper__tablescroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.paper--tex .paper__table td { white-space: nowrap; }
