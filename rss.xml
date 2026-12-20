@@ -8,13 +8,6 @@
     <language>en-us</language>
     <lastBuildDate>Sun, 06 Dec 2026 19:00:00 GMT</lastBuildDate>
 
-    <item>
-      <title>Joint Decoding for Masked Diffusion Language Models for Thermodynamic Hardware</title>
-      <link>https://benyi.ai/papers/joint-decoding-thermodynamic-sampling.html</link>
-      <guid>https://benyi.ai/papers/joint-decoding-thermodynamic-sampling.html</guid>
-      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Learned pairwise couplings sampled by chromatic block Gibbs, the native operation of thermodynamic sampling units, improve a small masked diffusion LM's parallel decoding on held-out text. Preprint v0.6.13; the gain is bounded, the learning rule's limits are disclosed, and all hardware results are simulated.</description>
-    </item>
 
     <item>
       <title>The Point Was Always to Be Outgrown</title>
